@@ -1,0 +1,23 @@
+import java.util.Date;
+
+public class Laporan {
+    private int id;
+    private Date tanggalLaporan;
+    private String format;
+
+    public Laporan(int id, String format) {
+        this.id = id;
+        this.format = format;
+        this.tanggalLaporan = new Date();
+    }
+
+    public File buatLaporan() {
+        // generate file laporan sesuai format
+        return null;
+    }
+
+    public File unduh() {
+        // proses unduh file laporan
+        return null;
+    }
+}
