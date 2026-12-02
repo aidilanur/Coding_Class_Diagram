@@ -1,13 +1,10 @@
-// ====== HasilKlasifikasi ======
 import java.util.Date;
-
 public class HasilKlasifikasi {
     private int id;
     private int produkId;
     private String kelasPrediksi;
     private double probabilitas;
     private Date tanggalKlasifikasi;
-
     public HasilKlasifikasi(int id, int produkId, String kelasPrediksi, double probabilitas, Date tanggalKlasifikasi) {
         this.id = id;
         this.produkId = produkId;
@@ -15,11 +12,9 @@ public class HasilKlasifikasi {
         this.probabilitas = probabilitas;
         this.tanggalKlasifikasi = tanggalKlasifikasi;
     }
-
     public int getProdukId() {
         return produkId;
     }
-
     public void tampilkan() {
         System.out.println("Produk ID: " + produkId + " | Kelas: " + kelasPrediksi + " | Prob: " + probabilitas);
     }
