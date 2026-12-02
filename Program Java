@@ -23,5 +23,3 @@ public class Pengguna {
     public void logout() {
     }
 }
-
-iya bisa diedit
