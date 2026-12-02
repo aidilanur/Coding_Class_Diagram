@@ -1,0 +1,21 @@
+public class DataTraining {
+    private int id;
+    private int produkId;
+    private String periode;
+    private int jumlahTerjual;
+    private String kelasPenjualan;
+
+    public DataTraining(int id, int produkId, String periode, int jumlahTerjual, String kelasPenjualan) {
+        this.id = id;
+        this.produkId = produkId;
+        this.periode = periode;
+        this.jumlahTerjual = jumlahTerjual;
+        this.kelasPenjualan = kelasPenjualan;
+    }
+
+    public void simpan() { /* simpan data training ke database */ }
+
+    public boolean validasi() {
+        return jumlahTerjual >= 0 && kelasPenjualan != null;
+    }
+}
