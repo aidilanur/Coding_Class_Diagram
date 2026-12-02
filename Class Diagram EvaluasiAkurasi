@@ -1,18 +1,14 @@
-// ====== EvaluasiAkurasi ======
 public class EvaluasiAkurasi {
     private int id;
     private int jumlahBenar;
     private int jumlahData;
     private double akurasi;
-
     private List<HasilKlasifikasi> hasilYangDievaluasi = new ArrayList<>();
-
     public EvaluasiAkurasi(int id, int jumlahBenar, int jumlahData) {
         this.id = id;
         this.jumlahBenar = jumlahBenar;
         this.jumlahData = jumlahData;
     }
-
     public double hitungAkurasi() {
         this.akurasi = (jumlahData == 0) ? 0 : (double) jumlahBenar / jumlahData;
         return this.akurasi;
