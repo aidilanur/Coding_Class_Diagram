@@ -1,0 +1,36 @@
+import java.util.Date;
+
+public class ModelNaiveBayes {
+    private int id;
+    private String namaModel;
+    private Date tanggalLatih;
+
+    private List<DataTraining> dataTrainingList;
+    private List<DataTesting> dataTestingList;
+    private EvaluasiAkurasi evaluasiAkurasi;
+
+    public ModelNaiveBayes(int id, String namaModel) {
+        this.id = id;
+        this.namaModel = namaModel;
+    }
+
+    public void latih() {
+        // proses pelatihan model menggunakan dataTrainingList
+        this.tanggalLatih = new Date();
+    }
+
+    public double hitungPrior() {
+        // P(kelas) = jumlah data per kelas / total data
+        return 0.0;
+    }
+
+    public double hitungLikelihood() {
+        // P(fitur|kelas) berdasarkan distribusi data training
+        return 0.0;
+    }
+
+    public HasilKlasifikasi klasifikasi(DataTesting data) {
+        // hitung probabilitas tiap kelas lalu pilih yang tertinggi
+        return new HasilKlasifikasi(0, data.getProdukId(), "Tinggi", 0.0, new Date());
+    }
+}
