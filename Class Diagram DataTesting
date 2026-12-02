@@ -1,1 +1,13 @@
+public class DataTesting {
+    private int id;
+    private int produkId;
+    private int jumlahTerjualAktual;
+    private String kelasAktual;
 
+    public DataTesting(int id, int produkId, int jumlahTerjualAktual, String kelasAktual) {
+        this.id = id;
+        this.produkId = produkId;
+        this.jumlahTerjualAktual = jumlahTerjualAktual;
+        this.kelasAktual = kelasAktual;
+    }
+}
